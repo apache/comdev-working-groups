@@ -17,6 +17,7 @@ line:
 ```
 MEETUP FUNDING REQUEST
 ======================
+(All amounts in US dollars)
 
 1. ORGANIZER
    Name:

@@ -59,6 +59,7 @@ Copy and paste into your email:
 ```
 MATERIALS PRE-APPROVAL REQUEST
 ===============================
+(All amounts in US dollars)
 
 1. EVENT
    Event name:
@@ -74,7 +75,7 @@ MATERIALS PRE-APPROVAL REQUEST
    [e.g., directional signage]   | $[X]
    [e.g., 2 power strips]        | $[X]
                                   |
-   TOTAL REQUESTED:              | $[X] (max $200)
+   TOTAL REQUESTED (max $200): $
 
 3. PURCHASE PLAN
    Where will you buy these? (local print shop, office supply

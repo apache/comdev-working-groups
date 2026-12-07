@@ -56,10 +56,14 @@ All files are plain text, fixed-field format. One file per grant.
 
 ### Speaker Travel Grant Record
 
+The `Status:` values are the master list in
+[summary-format.md](summary-format.md#status-values). Every record type
+uses the same list. Materials records start at PRE_APPROVED.
+
 ```
 SPEAKER TRAVEL GRANT
 ====================
-Status: [APPLIED | APPROVED | DENIED | COMPLETED | REIMBURSED]
+Status: [APPLIED | APPROVED | DENIED | COMPLETED | RECEIPTS_FILED | REIMBURSED | WITHDRAWN]
 
 Applicant:       [name]
 Apache ID:       [id or "none"]
@@ -100,7 +104,7 @@ Notes:
 ```
 MEETUP GRANT
 ============
-Status: [APPLIED | APPROVED | COMPLETED | REIMBURSED]
+Status: [APPLIED | APPROVED | DENIED | COMPLETED | RECEIPTS_FILED | REIMBURSED | WITHDRAWN]
 
 Organizer:       [name]
 Apache ID:       [id or "none"]
@@ -135,7 +139,7 @@ Notes:
 ```
 SPRINT GRANT
 ============
-Status: [APPLIED | APPROVED | COMPLETED | REIMBURSED]
+Status: [APPLIED | APPROVED | DENIED | COMPLETED | RECEIPTS_FILED | REIMBURSED | WITHDRAWN]
 
 Organizer:       [name]
 Apache ID:       [id]
@@ -174,7 +178,7 @@ Notes:
 ```
 SUMMIT GRANT
 ============
-Status: [APPLIED | APPROVED | COMPLETED | REIMBURSED]
+Status: [APPLIED | APPROVED | DENIED | COMPLETED | RECEIPTS_FILED | REIMBURSED | WITHDRAWN]
 
 Organizer:       [name]
 Apache ID:       [id]
@@ -209,7 +213,7 @@ Notes:
 ```
 MATERIALS REIMBURSEMENT
 =======================
-Status: [PRE-APPROVED | RECEIPTS FILED | REIMBURSED]
+Status: [PRE_APPROVED | RECEIPTS_FILED | REIMBURSED | WITHDRAWN]
 
 Organizer:       [name]
 Email:           [email]

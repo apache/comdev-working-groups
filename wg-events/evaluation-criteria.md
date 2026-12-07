@@ -36,6 +36,10 @@ Is this a meaningful venue that reaches a relevant audience?
 - 1: Smaller/newer event but still curated (has a CFP process)
 - 0: Uncurated event, or event primarily run by a single vendor
 
+Do not score a new, regional, or community-run event lower only because
+it is small or young. Judge the curation (a CFP process) and the
+relevance of the audience.
+
 ### 4. Geographic/Demographic Reach (0-3)
 
 Does this grant support underrepresented regions or communities?
@@ -51,21 +55,55 @@ Does this grant support underrepresented regions or communities?
 
 Is the requested amount proportional to the trip?
 
-- 3: Request covers only necessary costs; estimate aligns with
-  market rates for the route/city
-- 2: Slight premium but justifiable (peak travel dates, limited
-  flight options)
-- 1: Some costs seem inflatable but within range
-- 0: Request appears excessive for the trip described
+- 3: Request covers only necessary costs; at or below the estimate,
+  or up to 15% over it
+- 2: 15-30% over the estimate, and justifiable (peak travel dates,
+  limited flight options)
+- 1: 30-50% over the estimate; needs explanation
+- 0: More than 50% over the estimate; ask the applicant to clarify or
+  revise
+
+Score against the live quote in the cost estimate, not against the
+rule-of-thumb ranges. The mapping from the estimate's ASSESSMENT
+(Reasonable / High / Low) to this score is in
+[SKILL.md](SKILL.md#variance-guidelines-and-score-mapping). A request
+below the estimate is never scored lower for being cheap.
+
+These are legitimate costs, not padding, and the applicant does not
+have to explain them:
+- An arrival buffer night before the conference (two for long-haul
+  travel or large time-zone shifts), and overnight flights or trains
+- Lodging above the cheapest rate for safety, proximity to the
+  venue, or accessibility
+
+Cost reasonableness does not reward a fly-in, give-the-talk, leave trip
+just because it is cheaper. Attending the whole conference is a grant
+expectation. Partial attendance is fine for a genuine reason.
 
 ## Decision Process
 
 - Committee member posts evaluation to events-grants@ using
-  the [evaluation template](evaluation-template.md)
+  the [evaluation template](#evaluation-template) below
 - Second committee member confirms or challenges within 5 days
 - If two members agree (score >= 8): approved via lazy consensus
 - If disagreement: full committee discussion, majority vote
 - Chair breaks ties
+
+## Conflict of Interest and Recusal
+
+An evaluator recuses before scoring when any of these applies:
+- The evaluator works for the same employer as the applicant, or is a
+  co-speaker, co-organizer, relative, or close collaborator of the
+  applicant
+- The evaluator, or their employer, has a financial interest in the
+  conference or the talk
+- The evaluator is the applicant
+
+The evaluator posts "Recused: [reason category]" on-list, takes no part
+in the discussion or vote, and the chair asks another member to
+evaluate. The reason category is enough; private detail is not
+required. The chair recuses by handing the chair duties for that
+application to another member.
 
 ## Evaluation Template
 

@@ -157,7 +157,7 @@ grand_totals:
 
 | Field | Type | Description |
 |-------|------|-------------|
-| approved_count | integer | Number of grants with status != denied |
+| approved_count | integer | Number of grants with status approved, pre_approved, completed, receipts_filed or reimbursed. Excludes applied, denied and withdrawn |
 | approved_amount | integer | Sum of all `approved` fields |
 | disbursed_count | integer | Number with status == reimbursed |
 | disbursed_amount | integer | Sum of all `disbursed` fields |
@@ -167,13 +167,14 @@ grand_totals:
 
 | Status | Meaning |
 |--------|---------|
-| applied | Application received, not yet evaluated |
+| applied | Application received, not yet evaluated. Not counted in approved totals |
+| pre_approved | Materials only: pre-approved, awaiting purchase + receipts |
 | approved | Evaluated and approved; awaiting event + receipts |
 | denied | Evaluated and denied |
 | completed | Event attended; awaiting receipts |
 | receipts_filed | Receipts submitted; awaiting reimbursement |
 | reimbursed | Money paid out; grant complete |
-| withdrawn | Applicant withdrew or event cancelled |
+| withdrawn | Applicant withdrew, event cancelled, or grant closed for no deliverable. Not counted in approved totals |
 
 ## Commit Convention
 

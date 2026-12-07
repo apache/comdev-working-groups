@@ -12,6 +12,7 @@ events-grants@community.apache.org with subject line:
 ```
 SPEAKER TRAVEL GRANT APPLICATION
 =================================
+(All amounts in US dollars)
 
 1. ABOUT YOU
    Name:
@@ -38,10 +39,18 @@ SPEAKER TRAVEL GRANT APPLICATION
 
 4. TRAVEL DETAILS
    Traveling from (city, country):
-   Estimated airfare (economy class):
-   Estimated hotel (# nights x nightly rate):
+   Travel mode [air / rail / other]:
+   Estimated fare (economy class, air or rail):
+   Lodging type [hotel / short-term rental / other]:
+   Estimated lodging (# nights x nightly rate):
+   Reason for any extra night or higher rate (arrival buffer, safety,
+   venue proximity, accessibility -- optional):
    Conference registration fee (if any):
-   Other costs (ground transport, visa, etc.):
+   Meals provided by the conference or another source? [Yes/No/Partial]:
+   Visa costs (if any):
+   Baggage and seat fees (if any):
+   Travel to your origin airport or station:
+   Other costs (local transport, etc.):
    TOTAL ESTIMATED COST:
 
 5. AMOUNT REQUESTED
@@ -74,7 +83,12 @@ SPEAKER TRAVEL GRANT APPLICATION
 
 ## Important notes
 
-- Maximum grant: $3,000
+- Maximum grant: $3,000. All amounts are in US dollars; convert other
+  currencies and say which exchange rate you used
+- We expect you to attend the whole conference, not just give your
+  talk. Partial attendance is fine for a genuine reason
+- Fares rise as the date nears. If waiting for a decision would raise
+  your fare, say so in section 7
 - We will independently verify your cost estimates by checking current
   economy airfare rates and reasonable hotel options within 3 miles of
   the venue. Inflated requests will be rejected.

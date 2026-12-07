@@ -17,6 +17,7 @@ line:
 ```
 SPRINT FUNDING REQUEST
 ======================
+(All amounts in US dollars)
 
 1. ORGANIZER
    Name:
@@ -31,13 +32,14 @@ SPRINT FUNDING REQUEST
    Venue cost: $0 (donated) / $[amount]
    Expected attendance:
    Event page URL (if exists):
+   Will any funded attendees share accommodation? [Yes/No]:
 
 3. PROJECT
    Apache project:
    What will participants work on? (curated issues, docs, release
    prep, etc.):
    Link to curated issue list (if available):
-   How many experienced reviewers will be present to review PRs?
+   Number of experienced reviewers who will be present to review PRs:
 
 4. BUDGET
    Venue (if not donated): $

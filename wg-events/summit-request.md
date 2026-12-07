@@ -17,6 +17,7 @@ line:
 ```
 SUMMIT FUNDING REQUEST
 ======================
+(All amounts in US dollars)
 
 1. ORGANIZER
    Name:
@@ -32,6 +33,7 @@ SUMMIT FUNDING REQUEST
    Venue cost: $
    Expected attendance:
    Event page URL (if exists):
+   Will any funded attendees share accommodation? [Yes/No]:
 
 3. PROJECT & PROGRAM
    Apache project:
@@ -57,8 +59,7 @@ SUMMIT FUNDING REQUEST
    reduced scope, etc.)
 
 6. PMC APPROVAL (REQUIRED)
-   Link to lists.apache.org thread showing your project PMC has
-   discussed and approved this summit request:
+   PMC approval link (lists.apache.org thread where your PMC approved):
 
 7. EXPECTED OUTCOMES
    What does success look like for this event?
@@ -73,7 +74,7 @@ SUMMIT FUNDING REQUEST
   are returned without evaluation.
 - Full committee review (all members invited to score)
 - Minimum two evaluations posted to list
-- ComDev PMC vote required (since this is >$2,000)
+- ComDev PMC vote required for every summit
 - Chair presents recommendation to PMC with committee scores
 
 Turnaround: 20 business days (allow time for PMC vote cycle).

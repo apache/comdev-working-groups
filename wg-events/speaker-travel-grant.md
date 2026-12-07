@@ -23,14 +23,25 @@ any missing information.
 ### 3. Cost Estimation
 
 A committee member (or AI-assisted skill -- see SKILL.md) estimates
-reasonable costs for the trip:
+reasonable costs for the trip, in US dollars:
 
-- Flight: based on public fare comparison (Google Flights, Skyscanner)
-- Hotel: based on conference-block rate or mid-range hotel near venue
-- Ground transport: standard estimate for the city
+- Transport: based on public fare comparison (Google Flights,
+  Skyscanner), and rail where it is a realistic option
+- Lodging: based on conference-block rate, a mid-range hotel near the
+  venue, or a short-term rental
+- Ground transport: standard estimate, scaled to how the applicant
+  arrives
 
 The estimate is posted to the list as a sanity check against the
-applicant's stated costs.
+applicant's stated costs. Every figure must be reproducible from a
+public source so the applicant can verify it. A person decides; an AI
+assistant only prepares the estimate.
+
+Fares usually rise as the date nears. If the decision window below
+would push booking into a higher fare, say so in section 7 of the
+application and the chair may expedite the review. The estimate is
+measured against prices on the day it is made, and a fare increase
+caused by decision time is not held against the applicant.
 
 ### 4. Evaluation (within 15 business days)
 
@@ -55,6 +66,13 @@ Committee chair emails the applicant (cc: events-grants@) with:
 
 Applicant attends the conference and gives their talk.
 
+Full participation is a grant expectation. The hallway track is often
+as valuable to the ASF as the talk. A fly-in, give-the-talk, leave trip
+is not preferred, and a lower cost does not make it score better.
+Partial attendance is fine when there is a genuine reason, such as a
+visa limit, a family or health need, or a work conflict, and the
+applicant does not need to give private detail.
+
 ### 7. Deliverables (within 30 days of event)
 
 Applicant provides at least ONE of:
@@ -64,7 +82,11 @@ Applicant provides at least ONE of:
 - Trip report to dev@community.apache.org
 - Social media coverage
 
-### 8. Reimbursement
+Reimbursement is released after the deliverable is posted. If no
+deliverable arrives within 30 days, the chair sends one reminder. If
+there is still none, the grant is closed without payment, recorded as
+WITHDRAWN, and the committee takes it into account when it evaluates
+that person's later applications. Reimbursement
 
 Applicant emails receipts to events-grants@. Committee chair
 triggers reimbursement through ASF Treasurer.

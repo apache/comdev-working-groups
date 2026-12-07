@@ -13,42 +13,80 @@ Checks that all required fields are filled in (not blank after the colon).
 # dependencies = []
 # ///
 
+import re
 import sys
 
 REQUIRED_FIELDS = {
     "SPEAKER TRAVEL": [
         "Name:", "Email:", "Conference name:", "Conference dates:",
         "Conference location", "Talk title:", "Has the talk been accepted?",
-        "Traveling from", "TOTAL ESTIMATED COST:", "Amount requested",
+        "Traveling from", "TOTAL ESTIMATED COST", "Amount requested",
     ],
     "MEETUP FUNDING": [
-        "Name:", "Email:", "Date:", "Venue", "Expected attendance:",
+        "Name:", "Email:", "Date:", "Venue (name + address)", "Expected attendance:",
         "TOTAL REQUESTED",
     ],
     "SPRINT FUNDING": [
-        "Name:", "Apache ID:", "Date:", "Venue", "Apache project:",
-        "TOTAL REQUESTED", "reviewers will be present",
+        "Name:", "Apache ID:", "Date:", "Venue (name + address)", "Apache project:",
+        "TOTAL REQUESTED", "Number of experienced reviewers",
     ],
     "SUMMIT FUNDING": [
-        "Name:", "Apache ID:", "Date:", "Venue", "Apache project:",
-        "TOTAL REQUESTED", "PMC APPROVAL",
+        "Name:", "Apache ID:", "Date:", "Venue (name + address)", "Apache project:",
+        "TOTAL REQUESTED", "PMC approval link",
     ],
     "MATERIALS PRE-APPROVAL": [
-        "Event name:", "Event date:", "TOTAL REQUESTED:", "Name:", "Email:",
+        "Event name:", "Event date:", "TOTAL REQUESTED", "Name:", "Email:",
     ],
 }
+
+
+def field_pattern(label):
+    """Regex for one form line: optional "N." prefix, the label, any
+    parenthetical or bracketed hint, a colon, then the value.
+
+    The label must start the line, so "Date:" cannot match inside
+    "Conference dates:". The hint between the label and the colon may
+    not contain a colon or a newline, so a match never spans lines.
+    """
+    stem = re.escape(label.rstrip(":"))
+    return re.compile(
+        r"^[ \t]*(?:\d+\.[ \t]*)?" + stem + r"[^:\n]*:[ \t]*(?P<value>[^\n]*)$",
+        re.IGNORECASE | re.MULTILINE,
+    )
+
+
+def is_blank(value):
+    """True if the value is empty or still a template placeholder."""
+    value = value.strip()
+    if not value or value == "$":
+        return True
+    # Untouched placeholder such as "[Yes/No]" or "$[amount]".
+    return bool(re.fullmatch(r"\$?\[[^\]]*\]", value))
+
+
+def detect_form_type(text):
+    for key in REQUIRED_FIELDS:
+        if key in text:
+            return key
+    return None
+
+
+def check_form(text, form_type):
+    """Return a list of problems; an empty list means the form is complete."""
+    problems = []
+    for field in REQUIRED_FIELDS[form_type]:
+        matches = list(field_pattern(field).finditer(text))
+        if not matches:
+            problems.append(f"MISSING FIELD: '{field}' not found in form")
+        elif all(is_blank(m.group("value")) for m in matches):
+            problems.append(f"BLANK: '{field}' has no value")
+    return problems
 
 
 def main():
     text = sys.stdin.read()
 
-    # Detect form type
-    form_type = None
-    for key in REQUIRED_FIELDS:
-        if key in text:
-            form_type = key
-            break
-
+    form_type = detect_form_type(text)
     if not form_type:
         print("ERROR: Could not identify form type.")
         print("Expected one of:", list(REQUIRED_FIELDS.keys()))
@@ -57,29 +95,14 @@ def main():
     print(f"Form type: {form_type}")
     print()
 
-    missing = []
-    for field in REQUIRED_FIELDS[form_type]:
-        # Find the field and check if there's content after it
-        idx = text.find(field)
-        if idx == -1:
-            missing.append(f"MISSING FIELD: '{field}' not found in form")
-            continue
-        # Get the rest of the line after the field label
-        line_end = text.find("\n", idx)
-        if line_end == -1:
-            line_end = len(text)
-        value = text[idx + len(field):line_end].strip()
-        if not value or value in ("$", "$[X]", "[", ""):
-            missing.append(f"BLANK: '{field}' has no value")
-
+    missing = check_form(text, form_type)
     if missing:
         print(f"ISSUES ({len(missing)}):")
         for m in missing:
             print(f"  - {m}")
         sys.exit(1)
-    else:
-        print("All required fields present and filled.")
-        sys.exit(0)
+    print("All required fields present and filled.")
+    sys.exit(0)
 
 
 if __name__ == "__main__":

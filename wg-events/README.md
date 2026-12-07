@@ -33,7 +33,12 @@ event support funds. This includes:
 - **Reporting:** Quarterly summary to dev@community.apache.org showing
   events funded, amounts disbursed, and outcomes reported
 - **Decision-making:** Lazy consensus on the WG private list for
-  routine grants; PMC vote required for contingency spend
+  routine grants; PMC vote required for contingency spend and for
+  every single-day summit. Speaker travel, meetup, sprint and materials
+  grants are decided by the committee within the category budget and
+  need no PMC vote, whatever the amount.
+- **Currency:** All amounts in this program, including forms, caps and
+  scoring, are US dollars (USD).
 
 ## Coordination
 
@@ -84,6 +89,22 @@ This information is not public. Only aggregate statistics (number of
 events funded, number of grants awarded) are reported in the quarterly
 summary to dev@community.apache.org.
 
+### Record retention
+
+Private financial records contain personal information (employer
+status, inability to self-fund, payment details). The ComDev PMC will
+set how long they are kept and when they are deleted, in consultation
+with the ASF Treasurer. Until the PMC records that decision here, the
+default is to keep every record and delete none.
+
+TODO (PMC): state the retention period and the deletion step.
+
+## Conflict of interest
+
+Committee members recuse themselves from any application where they
+have a conflict. See
+[evaluation-criteria.md](evaluation-criteria.md#conflict-of-interest-and-recusal).
+
 ## Eligibility (all programs)
 
 This fund targets projects and contributors who **cannot get support
@@ -101,6 +122,15 @@ elsewhere**:
 
 Principle: **ASF resources go where the market won't.**
 
+**Limits per person:** One Speaker Travel Grant per person per fiscal
+year. Meetup funding is limited to one funded meetup per organizer per
+month. Other programs have no per-person cap, and the committee may
+decline a repeat request from one person in favor of new applicants.
+
+**Deliverables:** Grants are paid against committed deliverables. If
+the deliverable does not appear, the grant is not paid. See
+[speaker-travel-grant.md](speaker-travel-grant.md#7-deliverables-within-30-days-of-event).
+
 ## Files in this directory
 
 | File | Purpose |
@@ -117,3 +147,5 @@ Principle: **ASF resources go where the market won't.**
 | summary-format.md | summary.yml schema reference and field documentation |
 | COMMITTEE-HOWTO.md | Step-by-step operations guide for committee members |
 | SKILL.md | AI-assisted cost estimation skill |
+| bin/ | Helper scripts (update-summary.py, validate-application.py) |
+| tests/ | Unit tests for the helper scripts |
